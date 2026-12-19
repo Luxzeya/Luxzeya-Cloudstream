@@ -1,0 +1,21 @@
+[
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=kuramanime.ing&sz=%size%",
+    "apiVersion": 1,
+    "authors": [
+      "Luxzeya"
+    ],
+    "fileSize": 0,
+    "status": 1,
+    "language": "id",
+    "name": "Kuramanime",
+    "internalName": "Kuramanime",
+    "repositoryUrl": "https://github.com/Luxzeya/Clouadstream-repo",
+    "tvTypes": [
+      "Anime"
+    ],
+    "url": "https://raw.githubusercontent.com/Luxzeya/Clouadstream-repo/builds/kuramanime.cs3",
+    "version": 1,
+    "description": "Nonton anime subtitle Indonesia dari Kuramanime"
+  }
+]
